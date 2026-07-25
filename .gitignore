@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.jsonl
+
+# third-party; read it at transformer-circuits.pub, don't redistribute it from here
+workspace-paper.md
